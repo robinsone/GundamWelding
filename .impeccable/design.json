@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T14:03:25.748-05:00",
+  "title": "Design System: Gundam Welding",
+  "extensions": {
+    "colorMeta": {
+      "signal-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#c63b2f",
+        "tonalRamp": [
+          "#2e0d0a",
+          "#5a1712",
+          "#84251d",
+          "#ad3027",
+          "#c63b2f",
+          "#dc766c",
+          "#edafa8",
+          "#f7dfdc"
+        ]
+      },
+      "signal-red-hover": {
+        "role": "primary",
+        "displayName": "Signal Red Hover",
+        "canonical": "#a82c25",
+        "tonalRamp": [
+          "#250907",
+          "#4a120f",
+          "#6d1c17",
+          "#8b251f",
+          "#a82c25",
+          "#c76b65",
+          "#dfa39f",
+          "#f2d9d7"
+        ]
+      },
+      "deep-navy": {
+        "role": "neutral",
+        "displayName": "Deep Navy",
+        "canonical": "#172a3d",
+        "tonalRamp": [
+          "#05090d",
+          "#0a1420",
+          "#172a3d",
+          "#243b4d",
+          "#3c5669",
+          "#6f8490",
+          "#b4c0c7",
+          "#e4e9ec"
+        ]
+      },
+      "night-navy": {
+        "role": "neutral",
+        "displayName": "Night Navy",
+        "canonical": "#111c27",
+        "tonalRamp": [
+          "#030608",
+          "#091018",
+          "#111c27",
+          "#243542",
+          "#405563",
+          "#728590",
+          "#b5c0c7",
+          "#e5eaed"
+        ]
+      },
+      "steel-navy": {
+        "role": "neutral",
+        "displayName": "Steel Navy",
+        "canonical": "#243b4d",
+        "tonalRamp": [
+          "#080f14",
+          "#121f29",
+          "#243b4d",
+          "#3d5667",
+          "#607782",
+          "#8da0a8",
+          "#c2cbd0",
+          "#e9edef"
+        ]
+      },
+      "signal-amber": {
+        "role": "secondary",
+        "displayName": "Inspection Amber",
+        "canonical": "#d6a62f",
+        "tonalRamp": [
+          "#2b2106",
+          "#5b4610",
+          "#86691b",
+          "#b28b27",
+          "#d6a62f",
+          "#e4bf62",
+          "#f0d99e",
+          "#faf0d7"
+        ]
+      },
+      "light-alloy": {
+        "role": "neutral",
+        "displayName": "Light Alloy",
+        "canonical": "#edf0ee",
+        "tonalRamp": [
+          "#202524",
+          "#3c4441",
+          "#606966",
+          "#88918e",
+          "#b2b9b6",
+          "#d2d7d4",
+          "#edf0ee",
+          "#fafbf9"
+        ]
+      },
+      "alloy-panel": {
+        "role": "neutral",
+        "displayName": "Alloy Panel",
+        "canonical": "#d7dedb",
+        "tonalRamp": [
+          "#18201e",
+          "#323f3b",
+          "#4f5f59",
+          "#77857f",
+          "#9ba7a2",
+          "#bdc7c3",
+          "#d7dedb",
+          "#f2f5f3"
+        ]
+      },
+      "technical-line": {
+        "role": "neutral",
+        "displayName": "Technical Line",
+        "canonical": "#9facaf",
+        "tonalRamp": [
+          "#171c1c",
+          "#303a3c",
+          "#4d595c",
+          "#6b797c",
+          "#879598",
+          "#9facaf",
+          "#c5cdcf",
+          "#e8ebec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dossier Ink",
+        "canonical": "#15202a",
+        "tonalRamp": [
+          "#040607",
+          "#0a1015",
+          "#15202a",
+          "#2b3b47",
+          "#4f606b",
+          "#7c8a91",
+          "#bdc6ca",
+          "#e8ecee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero promises and the strongest short statements."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section openings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service names, benefits, and figure captions."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Readable service, project, and form-support copy."
+      },
+      "label": {
+        "displayName": "Operational Label",
+        "purpose": "Navigation, actions, field labels, and technical annotations."
+      }
+    },
+    "shadows": [
+      {
+        "name": "service-note-elevation",
+        "value": "0 18px 50px rgba(16, 24, 33, 0.2)",
+        "purpose": "Lift the hero service note above the photograph as a physical panel."
+      },
+      {
+        "name": "stamp-elevation",
+        "value": "0 12px 30px rgba(17, 28, 39, 0.2)",
+        "purpose": "Ground the circular inspection stamp above the about image."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-field-arrive",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Resolve the hero welding field once with a quick material-settling curve."
+      },
+      {
+        "name": "duration-field-arrive",
+        "value": "900ms",
+        "purpose": "Duration of the single hero image reveal."
+      },
+      {
+        "name": "duration-state",
+        "value": "160ms",
+        "purpose": "Compact response timing for controls and links."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary conversion action with a divided arrow compartment.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#quote\">Get a fast quote<span class=\"ds-btn-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M7 17 17 7M8 7h9v9\" /></svg></span></a>",
+      "css": ".ds-btn-primary{min-height:56px;border:1px solid transparent;display:inline-flex;align-items:center;justify-content:space-between;gap:30px;padding:0 10px 0 23px;background:var(--orange);color:#fff;font:700 .75rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:transform 160ms ease,background 160ms ease}.ds-btn-primary:hover{background:#a82c25;transform:translateY(-2px)}.ds-btn-primary:focus-visible{outline:3px solid #d6a62f;outline-offset:4px}.ds-btn-icon{display:grid;place-items:center;width:36px;height:36px;border-left:1px solid rgba(255,255,255,.35)}.ds-btn-icon svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:square;stroke-linejoin:miter}"
+    },
+    {
+      "name": "Text Navigation Action",
+      "kind": "nav",
+      "refersTo": "text-link",
+      "description": "Low-emphasis directional link for secondary movement through the page.",
+      "html": "<a class=\"ds-text-action\" href=\"#services\">Explore services<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 5v14m-6-6 6 6 6-6\" /></svg></a>",
+      "css": ".ds-text-action{display:inline-flex;align-items:center;color:#233744;font:600 .75rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.ds-text-action svg{width:1em;height:1em;margin-left:14px;fill:none;stroke:currentColor;stroke-width:1.7;transition:transform 160ms ease}.ds-text-action:hover svg{transform:translateY(3px)}.ds-text-action:focus-visible{outline:3px solid #d6a62f;outline-offset:4px}"
+    },
+    {
+      "name": "Dossier Service Row",
+      "kind": "card",
+      "refersTo": "service-row",
+      "description": "Operational service record with icon, title, explanation, and action.",
+      "html": "<article class=\"ds-service-row\"><svg class=\"ds-service-row-icon\" viewBox=\"0 0 52 52\" aria-hidden=\"true\"><path d=\"M6 29h14l9-12 6 18 5-9h6M9 37h34M15 16h8v8M39 9l4-4M35 8l3-5M44 12l5-2\" /></svg><h3>Welding<br />on-site</h3><p>Repairs and installations completed at your jobsite, ranch, or business.</p><a href=\"#quote\">Get help now <svg class=\"ds-service-row-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" /></svg></a></article>",
+      "css": ".ds-service-row{display:grid;grid-template-columns:80px 1fr 1.1fr 130px;gap:34px;align-items:center;min-height:220px;padding:38px 24px;border-bottom:1px solid #9facaf;background:#edf0ee;color:#15202a;transition:background 200ms ease}.ds-service-row:hover{background:#f2f3ef}.ds-service-row-icon{width:60px;height:60px;fill:none;stroke:#c63b2f;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.ds-service-row h3{margin:0;font:700 2.5rem/.95 \"Barlow Condensed\",Impact,sans-serif;letter-spacing:-.02em;text-transform:uppercase}.ds-service-row p{margin:0;color:#526169;font:.86rem/1.65 \"DM Sans\",Arial,sans-serif}.ds-service-row a{align-self:end;margin-bottom:6px;color:#243b4d;font:700 .68rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.12em;text-decoration:none;text-transform:uppercase}.ds-service-row-arrow{width:16px;height:16px;margin-left:12px;vertical-align:-3px;fill:none;stroke:#c63b2f;stroke-width:1.7}.ds-service-row a:focus-visible{outline:3px solid #d6a62f;outline-offset:4px}"
+    },
+    {
+      "name": "Hero Service Highlight",
+      "kind": "custom",
+      "refersTo": "hero-service-note",
+      "description": "Layered navy deployment note for the hero photograph.",
+      "html": "<aside class=\"ds-service-note\"><span>01</span><div><p>Mobile service unit</p><strong>We bring the shop<br />to the job.</strong></div></aside>",
+      "css": ".ds-service-note{display:flex;gap:22px;min-width:340px;padding:22px 26px;border:1px solid #d9dddb;border-top:4px solid #d6a62f;background:#172a3d;color:#fff;box-shadow:0 18px 50px rgba(16,24,33,.2)}.ds-service-note>span{padding-top:5px;color:#d7a630;font:600 .65rem/1 \"DM Sans\",Arial,sans-serif;letter-spacing:.12em}.ds-service-note p{margin:0 0 4px;color:#d7a630;font:700 .7rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.ds-service-note strong{font:700 1.45rem/1.05 \"Barlow Condensed\",Impact,sans-serif;text-transform:uppercase}"
+    },
+    {
+      "name": "Quote Input",
+      "kind": "input",
+      "refersTo": "form-input",
+      "description": "Square light-alloy input with a red focus state.",
+      "html": "<label class=\"ds-field\"><span>Your name</span><input type=\"text\" placeholder=\"First and last name\" /></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:8px}.ds-field span{font:700 .66rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#15202a}.ds-field input{height:51px;padding:14px 15px;border:1px solid #9eabad;border-radius:0;outline:0;background:#f2f3ef;color:#15202a;font:400 .82rem/1.6 \"DM Sans\",Arial,sans-serif;transition:border-color 160ms ease,box-shadow 160ms ease,background 160ms ease}.ds-field input:focus{border-color:#c63b2f;background:#fff;box-shadow:0 0 0 3px rgba(198,59,47,.12)}.ds-field input::placeholder{color:#59666b}.ds-field input[aria-invalid=\"true\"]{border-color:#b84125}"
+    },
+    {
+      "name": "Quote Form Panel",
+      "kind": "card",
+      "refersTo": "quote-panel",
+      "description": "Flat alloy form container identified by a heavy navy top rule.",
+      "html": "<form class=\"ds-form-panel\"><label class=\"ds-panel-label\">Email address<input type=\"email\" placeholder=\"you@example.com\" /></label><button type=\"button\">Send project details</button><p>This form opens your email app with the project details filled in.</p></form>",
+      "css": ".ds-form-panel{display:flex;flex-direction:column;gap:22px;padding:38px;border:1px solid #9facaf;border-top:5px solid #172a3d;background:#d7dedb;color:#15202a}.ds-panel-label{display:flex;flex-direction:column;gap:8px;font:700 .66rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-form-panel input{height:51px;padding:14px 15px;border:1px solid #9eabad;border-radius:0;background:#f2f3ef;color:#15202a;font:400 .82rem/1.6 \"DM Sans\",Arial,sans-serif}.ds-form-panel input:focus{outline:0;border-color:#c63b2f;box-shadow:0 0 0 3px rgba(198,59,47,.12)}.ds-form-panel button{min-height:56px;border:0;background:#c63b2f;color:#fff;font:700 .75rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-form-panel button:hover{background:#a82c25}.ds-form-panel button:focus-visible{outline:3px solid #d6a62f;outline-offset:4px}.ds-form-panel p{margin:-7px 0 0;color:#4e5b61;font:.65rem/1.6 \"DM Sans\",Arial,sans-serif;text-align:center}"
+    },
+    {
+      "name": "Mobile Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-mobile",
+      "description": "Deep-navy, full-height mobile navigation with large condensed destinations.",
+      "html": "<nav class=\"ds-mobile-nav\" aria-label=\"Primary\"><a href=\"#services\">Services</a><a href=\"#work\">In action</a><a href=\"#about\">Why Gundam</a><a class=\"ds-mobile-nav-cta\" href=\"#quote\">Get a quote <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" /></svg></a></nav>",
+      "css": ".ds-mobile-nav{display:flex;flex-direction:column;width:min(86vw,390px);min-height:440px;padding:44px 34px;background:#111c27}.ds-mobile-nav>a{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.13);color:#fff;font:600 2rem/1 \"Barlow Condensed\",Impact,sans-serif;text-transform:uppercase;text-decoration:none}.ds-mobile-nav>a:hover{color:#e35340}.ds-mobile-nav>a:focus-visible{outline:3px solid #d6a62f;outline-offset:4px}.ds-mobile-nav .ds-mobile-nav-cta{display:flex;align-items:center;justify-content:space-between;margin-top:30px;padding:13px 17px;border:1px solid #6b7c83;font:700 .7rem/1.4 \"DM Sans\",Arial,sans-serif;letter-spacing:.08em}.ds-mobile-nav .ds-mobile-nav-cta svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7}.ds-mobile-nav .ds-mobile-nav-cta:hover{background:#c63b2f;color:#fff;border-color:#c63b2f}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Hangar Service Dossier",
+    "overview": "The system makes a credible mobile welding business feel prepared, exact, and field-ready. Light-alloy pages behave like service sheets, while deep navy regions carry structural weight. Red is the action and service signal; amber is reserved for technical emphasis, focus, and inspection details. The Gundam Wing-adjacent character comes from disciplined panel language, deployment terminology, and original geometric hardware cues—not from franchise assets or affiliation.\n\nCondensed uppercase display type delivers the mechanical voice; a quieter sans serif carries the practical details. Welding photography proves the work category, but technical rules, labeled panels, and honest stock-image disclosure keep the photography grounded in a service dossier rather than an entertainment theme.",
+    "keyCharacteristics": [
+      "Light-alloy working surfaces with deep navy structural bands.",
+      "Red action signals and sparing amber technical accents.",
+      "Rectilinear panels, hard corners, ruled dividers, and clipped geometry.",
+      "Strong editorial display type paired with compact operational labels.",
+      "Mobile-first quote access with immediate, reduced-motion-safe content."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Discipline Rule",
+        "body": "Red asks for action or marks operational importance. Amber marks focus and inspection. Do not distribute both as decoration across ordinary text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Voice Rule",
+        "body": "Barlow Condensed is for strong, short, uppercase statements and titles; it does not carry paragraphs, form values, or fine-print disclosure.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dossier Alignment Rule",
+        "body": "New sections align to the shared page field and its internal column rhythm. Decorative labels must never force a second, competing grid.",
+        "section": "layout"
+      },
+      {
+        "name": "The Panel Before Shadow Rule",
+        "body": "Establish hierarchy with material color, border, and alignment first. Use shadow only for an object physically layered over photography.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hard-Panel Rule",
+        "body": "Keep primary panels and controls square. Reserve clipping or circular forms for compact identity and inspection devices, not for every component.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do make red controls and high-priority operational signals immediately findable.",
+      "Do use the shared page field and align new content to the established dossier grid.",
+      "Do pair condensed uppercase headings with concise sentence-case body copy.",
+      "Do preserve meaningful image alternative text and honest illustrative-photo disclosure.",
+      "Do keep the quote action visible and the email-based submission explanation explicit.",
+      "Do let reduced motion remove the hero reveal and all ongoing animation."
+    ],
+    "donts": [
+      "Don't use official Gundam logos, characters, franchise art, emblems, or affiliation language.",
+      "Don't soften the entire interface with rounded cards, pill filters, or soft all-purpose shadows.",
+      "Don't turn amber into a general page background or compete with red action signals.",
+      "Don't use display type for long descriptions, input content, or legal or operational notes.",
+      "Don't invent certifications, testimonials, verified project examples, pricing, or other evidence the product cannot support."
+    ]
+  }
+}
