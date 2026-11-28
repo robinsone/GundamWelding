@@ -68,20 +68,6 @@
       </a>
 
       <button
-        class="theme-toggle"
-        id="theme-toggle"
-        type="button"
-        aria-pressed="true"
-        aria-label="Switch to original theme"
-        title="Switch to original theme"
-      >
-        <span class="theme-toggle__label">Gundam</span>
-        <span class="theme-toggle__track" aria-hidden="true">
-          <span class="theme-toggle__knob"></span>
-        </span>
-      </button>
-
-      <button
         class="menu-toggle"
         type="button"
         aria-expanded="false"
@@ -96,10 +82,24 @@
         <a href="#services">Services</a>
         <a href="#work">In action</a>
         <a href="#about">Why Gundam</a>
-        <a class="nav-cta" href="#quote">
-          Get a quote
-          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg>
-        </a>
+        <div class="nav-actions">
+          <a class="nav-cta" href="#quote">
+            Get a quote
+            <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg>
+          </a>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-pressed="true"
+            aria-label="Switch to original theme"
+            title="Switch to original theme"
+          >
+            <span class="theme-toggle__track" aria-hidden="true">
+              <span class="theme-toggle__knob"></span>
+            </span>
+          </button>
+        </div>
       </nav>
     </header>
 

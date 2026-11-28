@@ -31,9 +31,10 @@
 .theme-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  margin-left: auto;
-  padding: 9px 0;
+  justify-content: center;
+  width: 50px;
+  height: 44px;
+  padding: 0 6px;
   border: 0;
   background: transparent;
   color: inherit;
@@ -89,27 +90,31 @@
   background: rgba(240, 90, 34, 0.2);
 }
 
-.site-header > .theme-toggle + .menu-toggle {
-  margin-left: 16px;
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 @media (max-width: 800px) {
-  [data-theme="gundam"] .site-header > .theme-toggle {
+  [data-theme="gundam"] .primary-nav .theme-toggle {
     color: #fff;
   }
 
+  .nav-actions {
+    width: 100%;
+    margin-top: 30px;
+    gap: 12px;
+  }
+
+  .nav-actions .nav-cta {
+    flex: 1;
+    margin-top: 0;
+  }
+
   .theme-toggle {
-    padding: 8px 0;
-  }
-}
-
-@media (max-width: 380px) {
-  .theme-toggle__label {
-    display: none;
-  }
-
-  .site-header > .theme-toggle + .menu-toggle {
-    margin-left: 10px;
+    width: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
   }
 }
 

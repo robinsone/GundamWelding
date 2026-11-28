@@ -6,7 +6,6 @@ const formStatus = document.querySelector("#form-status");
 const year = document.querySelector("#year");
 const contactEmail = "hello@gundamwelding.com";
 const themeToggle = document.querySelector("#theme-toggle");
-const themeLabel = themeToggle.querySelector(".theme-toggle__label");
 const themeStylesheet = document.querySelector("#theme-stylesheet");
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const validThemes = new Set(["gundam", "original"]);
@@ -21,7 +20,6 @@ function setTheme(theme, persist = true) {
   themeToggle.setAttribute("aria-pressed", String(isGundam));
   themeToggle.setAttribute("aria-label", isGundam ? "Switch to original theme" : "Switch to Gundam theme");
   themeToggle.setAttribute("title", isGundam ? "Switch to original theme" : "Switch to Gundam theme");
-  themeLabel.textContent = isGundam ? "Gundam" : "Original";
 
   if (persist) {
     try {
