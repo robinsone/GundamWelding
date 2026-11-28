@@ -5,6 +5,40 @@ const form = document.querySelector("#quote-form");
 const formStatus = document.querySelector("#form-status");
 const year = document.querySelector("#year");
 const contactEmail = "hello@gundamwelding.com";
+const themeToggle = document.querySelector("#theme-toggle");
+const themeLabel = themeToggle.querySelector(".theme-toggle__label");
+const themeStylesheet = document.querySelector("#theme-stylesheet");
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const validThemes = new Set(["gundam", "original"]);
+
+function setTheme(theme, persist = true) {
+  if (!validThemes.has(theme)) return;
+
+  const isGundam = theme === "gundam";
+  document.documentElement.dataset.theme = theme;
+  themeStylesheet.setAttribute("href", isGundam ? "gundam.css" : "styles.css");
+  themeColor.setAttribute("content", isGundam ? "#172a3d" : "#11100e");
+  themeToggle.setAttribute("aria-pressed", String(isGundam));
+  themeToggle.setAttribute("aria-label", isGundam ? "Switch to original theme" : "Switch to Gundam theme");
+  themeToggle.setAttribute("title", isGundam ? "Switch to original theme" : "Switch to Gundam theme");
+  themeLabel.textContent = isGundam ? "Gundam" : "Original";
+
+  if (persist) {
+    try {
+      localStorage.setItem("gundam-welding-theme", theme);
+    } catch (error) {
+      console.warn("Theme preference could not be saved.", error);
+    }
+  }
+}
+
+themeToggle.addEventListener("click", () => {
+  const nextTheme = document.documentElement.dataset.theme === "gundam" ? "original" : "gundam";
+  setTheme(nextTheme);
+  closeMenu();
+});
+
+setTheme(document.documentElement.dataset.theme, false);
 
 function closeMenu() {
   menuToggle.setAttribute("aria-expanded", "false");
@@ -28,6 +62,20 @@ document.addEventListener("keydown", (event) => {
     closeMenu();
   }
 });
+
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();

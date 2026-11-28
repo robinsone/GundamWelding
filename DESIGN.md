@@ -107,6 +107,11 @@ The system makes a credible mobile welding business feel prepared, exact, and fi
 
 Condensed uppercase display type delivers the mechanical voice; a quieter sans serif carries the practical details. Welding photography proves the work category, but technical rules, labeled panels, and honest stock-image disclosure keep the photography grounded in a service dossier rather than an entertainment theme.
 
+The header includes a persistent theme control. **Gundam** loads the full
+Hangar Service Dossier system from `gundam.css`; **Original** loads the
+dark industrial system from `styles.css`. Both retain the same service content
+and conversion flow, with the selected theme saved in local storage.
+
 **Key Characteristics:**
 - Light-alloy working surfaces with deep navy structural bands.
 - Red action signals and sparing amber technical accents.

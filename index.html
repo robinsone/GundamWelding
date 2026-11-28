@@ -15,7 +15,25 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        let theme = "gundam";
+        const requestedTheme = new URL(location.href).searchParams.get("theme");
+        if (requestedTheme === "original" || requestedTheme === "gundam") theme = requestedTheme;
+        try {
+          const savedTheme = localStorage.getItem("gundam-welding-theme");
+          if (!requestedTheme && (savedTheme === "original" || savedTheme === "gundam")) theme = savedTheme;
+        } catch (error) {
+          console.warn("Theme preference could not be read.", error);
+        }
+        document.documentElement.dataset.theme = theme;
+        document.write(
+          `<link id="theme-stylesheet" rel="stylesheet" href="${theme === "gundam" ? "gundam.css" : "styles.css"}" />`
+        );
+      })();
+    </script>
+    <noscript><link rel="stylesheet" href="gundam.css" /></noscript>
+    <link rel="stylesheet" href="common.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -48,6 +66,20 @@
           <span>Welding</span>
         </span>
       </a>
+
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-pressed="true"
+        aria-label="Switch to original theme"
+        title="Switch to original theme"
+      >
+        <span class="theme-toggle__label">Gundam</span>
+        <span class="theme-toggle__track" aria-hidden="true">
+          <span class="theme-toggle__knob"></span>
+        </span>
+      </button>
 
       <button
         class="menu-toggle"

@@ -1,0 +1,121 @@
+.svg-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  stroke-width: 1.7;
+}
+
+.text-link .icon {
+  display: inline-block;
+  margin-left: 14px;
+  vertical-align: -0.12em;
+}
+
+.service-card a .icon {
+  float: right;
+  width: 16px;
+  height: 16px;
+  color: var(--orange);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: auto;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: 700 0.6rem/1 var(--body);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.theme-toggle__track {
+  position: relative;
+  width: 38px;
+  height: 20px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  opacity: 0.8;
+  transition: opacity 160ms ease, background 160ms ease;
+}
+
+.theme-toggle__knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: currentColor;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-toggle:hover .theme-toggle__track {
+  opacity: 1;
+}
+
+[data-theme="gundam"] .theme-toggle {
+  color: #15202a;
+}
+
+[data-theme="gundam"] .theme-toggle__track {
+  background: rgba(198, 59, 47, 0.08);
+}
+
+[data-theme="gundam"] .theme-toggle__knob {
+  transform: translateX(18px);
+  background: #c63b2f;
+}
+
+[data-theme="original"] .theme-toggle {
+  color: #fff;
+}
+
+[data-theme="original"] .theme-toggle__track {
+  background: rgba(240, 90, 34, 0.2);
+}
+
+.site-header > .theme-toggle + .menu-toggle {
+  margin-left: 16px;
+}
+
+@media (max-width: 800px) {
+  [data-theme="gundam"] .site-header > .theme-toggle {
+    color: #fff;
+  }
+
+  .theme-toggle {
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .theme-toggle__label {
+    display: none;
+  }
+
+  .site-header > .theme-toggle + .menu-toggle {
+    margin-left: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle__knob,
+  .theme-toggle__track {
+    transition-duration: 0.01ms;
+  }
+}
